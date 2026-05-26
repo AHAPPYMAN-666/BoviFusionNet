@@ -1,0 +1,19 @@
+eating
+standing
+laying
+
+采食
+站立
+卧息
+
+Total count of lines where the first character is 0: 1372
+Total count of lines where the first character is 1: 3533
+Total count of lines where the first character is 2: 2490
+
+数据集划分开始
+总数量 1597
+训练集 1118
+验证集 320
+测试集 159
+
+数据集源地址: https://zenodo.org/records/15688349
